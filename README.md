@@ -1,2 +1,2 @@
-# Grow-It-
+# Grow It
 hydroponics go brrr
